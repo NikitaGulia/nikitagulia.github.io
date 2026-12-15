@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nikita | Data Analyst Portfolio</title>
+    <!-- Tailwind CSS for modern interactive styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #0d0b0a;
+            color: #f4f3ee;
+        }
+        /* Premium Chocolate Charcoal & Warm Copper Accents */
+        .premium-bg {
+            background-color: #0d0b0a;
+        }
+        .chocolate-box {
+            background: linear-gradient(145deg, #191412, #130e0c);
+            border: 1px solid #2d221f;
+        }
+        .chocolate-box:hover {
+            border-color: #e5383b;
+            box-shadow: 0 12px 30px -5px rgba(229, 56, 59, 0.2);
+            transform: translateY(-4px);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #f39c12, #e5383b, #f15bb5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .screenshot-frame {
+            background-color: #060505;
+            border: 1px dashed #42302c;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-[#e5383b] selection:text-white premium-bg min-h-screen">
+
+    <!-- NAVIGATION MENU -->
+    <nav class="sticky top-0 z-50 bg-[#0d0b0a]/90 backdrop-blur-md border-b border-[#2d221f]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <span class="text-xl font-bold tracking-wider text-gradient">NIKITA</span>
+                <div class="flex space-x-6 text-sm font-medium text-gray-400">
+                    <a href="#about" class="hover:text-[#f39c12] transition">About</a>
+                    <a href="#skills" class="hover:text-[#f39c12] transition">Skills</a>
+                    <a href="#projects" class="hover:text-[#f39c12] transition">Projects</a>
+                    <a href="#education" class="hover:text-[#f39c12] transition">Education</a>
+                    <a href="#contact" class="hover:text-[#f39c12] transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="about" class="max-w-5xl mx-auto pt-24 pb-16 px-4 text-center">
+        <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight mb-4">
+            Hello, I'm <span class="text-gradient">Nikita</span>
+        </h1>
+        <p class="text-2xl sm:text-3xl font-semibold text-[#f39c12] tracking-wide max-w-2xl mx-auto mb-6">
+            Aspiring Data Analyst
+        </p>
+        
+        <!-- ABOUT ME SECTION -->
+        <p class="text-gray-400 leading-relaxed text-base max-w-3xl mx-auto mb-10">
+            I am a dedicated BCA student with a profound passion for Data Analytics, structural problem solving, and technological innovation. I specialize in identifying intricate patterns, translating raw organizational information, and assembling interactive visual models to optimize quantitative processes.
+        </p>
+        
+        <div class="flex justify-center space-x-4">
+            <a href="#projects" class="px-6 h-12 flex items-center bg-[#e5383b] hover:bg-[#ba181b] font-medium rounded-lg transition-all shadow-lg shadow-red-950/40">
+                Explore My 11 Projects ↗
+            </a>
+            <a href="https://github.com/NikitaGulia" target="_blank" class="px-6 h-12 flex items-center border border-[#2d221f] bg-[#130e0c] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">
+                GitHub Profile ↗
+            </a>
+        </div>
+    </header>
+
+    <!-- CAREER OBJECTIVE SECTION -->
+    <section class="max-w-4xl mx-auto my-6 px-4">
+        <div class="chocolate-box rounded-2xl p-8 text-center transition-all">
+            <h2 class="text-xs font-bold text-[#e5383b] uppercase tracking-widest mb-3">Career Objective</h2>
+            <p class="text-gray-300 leading-relaxed text-base italic">
+                "To begin my career as a Data Analyst, where I can apply my knowledge of Excel, SQL, Python, and data analysis to solve problems, gain practical experience, and contribute to data-driven business decisions while continuously improving my skills."
+            </p>
+        </div>
+    </section>
+
+    <!-- 4-COLUMN VERTICAL TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="max-w-6xl mx-auto my-24 px-4">
+        <h2 class="text-3xl font-bold mb-2 text-center sm:text-left text-gradient inline-block">Technical Skills</h2>
+        <p class="text-gray-500 mb-10 text-center sm:text-left text-sm">Structured architectural framework of tools and processing competencies.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Box 1: Programming -->
+            <div class="chocolate-box rounded-xl p-6 transition-all flex flex-col">
+                <div class="text-[#f39c12] text-2xl mb-4">🐍</div>
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Programming</h3>
+                <ul class="space-y-3 text-sm text-gray-400 flex-grow">
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Python</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Pandas</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> NumPy</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Tkinter (GUI)</li>
+                </ul>
+            </div>
+
+            <!-- Box 2: Data Analytics -->
+            <div class="chocolate-box rounded-xl p-6 transition-all flex flex-col">
+                <div class="text-[#f39c12] text-2xl mb-4">📊</div>
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Data Analytics</h3>
+                <ul class="space-y-3 text-sm text-gray-400 flex-grow">
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> MySQL & SQL</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> MS Excel</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Power BI (Basic)</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> DAX & Power Query</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Data Cleaning</li>
+                </ul>
+            </div>
+
+            <!-- Box 3: Development Tools -->
+            <div class="chocolate-box rounded-xl p-6 transition-all flex flex-col">
+                <div class="text-[#f39c12] text-2xl mb-4">⚙️</div>
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Development Tools</h3>
+                <ul class="space-y-3 text-sm text-gray-400 flex-grow">
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> VS Code</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Jupyter Notebook</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Anaconda</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Git & GitHub</li>
+                </ul>
+            </div>
+
+            <!-- Box 4: Data Processing -->
+            <div class="chocolate-box rounded-xl p-6 transition-all flex flex-col">
+                <div class="text-[#f39c12] text-2xl mb-4">🗄️</div>
+                <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Data Processing</h3>
+                <ul class="space-y-3 text-sm text-gray-400 flex-grow">
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> File Handling</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Data Processing</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> CRUD Operations</li>
+                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Database Fundamentals</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 11 UNIQUE & PROFESSIONAL PROJECTS GRID -->
+    <section id="projects" class="max-w-6xl mx-auto my-20 px-4">
+        <h2 class="text-3xl font-bold mb-2 text-center sm:text-left text-gradient">Featured Projects</h2>
+        <p class="text-gray-400 mb-10 text-center sm:text-left">Explore my 11 tailored data analytics and software applications built with modern tech stacks.</p>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- Project 1: Excel Sales Dashboard -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project1.png" alt="Raw Data Analysis" class="h-44 w-full object-cover">
+                    
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-0.5 rounded border border-amber-900/50 font-bold">MS Excel</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Data Cleaning</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Raw Data Analysis & Sales Dashboard</h3>
+                        <p class="text-sm text-gray-400 mt-2">Organized raw commercial records, processed lookup models, and built filter slicers for sales distributions.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 2: Excel Performance -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project2.png" alt="Sales Performance Dashboard" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-0.5 rounded border border-amber-900/50 font-bold">Advanced Excel</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Pivot Charts</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Sales Performance Dashboard</h3>
+                        <p class="text-sm text-gray-400 mt-2">Developed automated trend grids evaluating target metrics, profit margins, and monthly business growths.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 3: WPS E-commerce -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project3.png" alt="E-commerce Dashboard Analysis" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-0.5 rounded border border-amber-900/50 font-bold">WPS Office</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">KPI Metrics</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">E-commerce Data & Dashboard Analysis</h3>
+                        <p class="text-sm text-gray-400 mt-2">Analyzed high-volume transaction datasets mapping product demands, regional invoices, and consumer profiles.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 4: Python Core App -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project4.png" alt="Python Student Management Backend" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-red-950/40 text-red-400 text-[10px] px-2 py-0.5 rounded border border-red-900/50 font-bold">Python</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Data Arrays</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Student Management System</h3>
+                        <p class="text-sm text-gray-400 mt-2">Engineered console backend scripts optimizing memory storage structures to log clean student indexing records.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 5: Python Tkinter GUI -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project5.png" alt="Student Management Tkinter GUI" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-red-950/40 text-red-400 text-[10px] px-2 py-0.5 rounded border border-red-900/50 font-bold">Tkinter GUI</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Desktop UI</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Student Management System (GUI)</h3>
+                        <p class="text-sm text-gray-400 mt-2">Constructed interactive graphical interface windows using structural frames to handle database entry workflows visually.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 6: Pandas Data Wrangling -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project6.png" alt="Pandas Data Wrangling" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-pink-950/40 text-pink-400 text-[10px] px-2 py-0.5 rounded border border-pink-900/50 font-bold">Pandas</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Data Wrangling</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Advanced Data Wrangling Framework</h3>
+                        <p class="text-sm text-gray-400 mt-2">Executed scripts parsing null values, handling missing records variances, and cleaning data columns inside notebooks.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 7: Pandas Merging -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project7.png" alt="Dataset Merging and Aggregation" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-pink-950/40 text-pink-400 text-[10px] px-2 py-0.5 rounded border border-pink-900/50 font-bold">Pandas</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Data Merging</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Dataset Merging & Aggregation System</h3>
+                        <p class="text-sm text-gray-400 mt-2">Combined fragmented business datasets using structural dataframe joins and automated custom summaries.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 8: Pandas GroupBy Tool -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project8.png" alt="Statistical GroupBy Processing Tool" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-pink-950/40 text-pink-400 text-[10px] px-2 py-0.5 rounded border border-pink-900/50 font-bold">Pandas framework</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">GroupBy Analysis</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Statistical GroupBy Processing Tool</h3>
+                        <p class="text-sm text-gray-400 mt-2">Wrote logical operations calculating multi-level group matrices for category segment profiling tasks.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 9: Pandas NumPy Operations -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project9.png" alt="Business Metrics Array Computations" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-pink-950/40 text-pink-400 text-[10px] px-2 py-0.5 rounded border border-pink-900/50 font-bold">Pandas & NumPy</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">Vectorization</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Business Metrics Array Computations</h3>
+                        <p class="text-sm text-gray-400 mt-2">Computed multi-dimensional company growth values using math operations on dataset index fields.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 10: Python MySQL Connectivity -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project10.png" alt="Relational Database Connector" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-yellow-950/40 text-yellow-500 text-[10px] px-2 py-0.5 rounded border border-yellow-900/50 font-bold">Python & MySQL</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">DB Connectivity</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Relational Database Connector Interface</h3>
+                        <p class="text-sm text-gray-400 mt-2">Established secure backend connection channels loading Python scripts information into target MySQL local host servers.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+            <!-- Project 11: Python MySQL CRUD Pipeline -->
+            <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
+                <div>
+                    <img src="images/project11.png" alt="Automated SQL CRUD Pipeline" class="h-44 w-full object-cover">
+                    <div class="p-5">
+                        <div class="flex flex-wrap gap-1.5 mb-3">
+                            <span class="bg-yellow-950/40 text-yellow-500 text-[10px] px-2 py-0.5 rounded border border-yellow-900/50 font-bold">MySQL Server</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-0.5 rounded">SQL Joins Logic</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Automated SQL Database CRUD Pipeline</h3>
+                        <p class="text-sm text-gray-400 mt-2">Built script functions performing remote append, filtering queries, and multi-table joins commands on live rows datasets.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white py-2.5 rounded font-medium transition text-gray-300">View on GitHub ↗</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SPLIT-CARD EDUCATION & TRAINING SECTION -->
+    <section id="education" class="max-w-5xl mx-auto my-24 px-4">
+        <h2 class="text-3xl font-bold mb-10 text-center sm:text-left text-gradient inline-block">Education & Training</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            
+            <!-- Academic Education Card -->
+            <div class="chocolate-box rounded-2xl p-6 transition-all flex flex-col justify-between border">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[10px] font-bold text-[#e5383b] tracking-widest uppercase">Academic Program</span>
+                        <span class="bg-red-950/40 text-red-400 text-[10px] font-bold px-2.5 py-1 rounded border border-red-900/40 uppercase tracking-wide">
+                            Currently Pursuing
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white leading-tight">Bachelor of Computer Applications (BCA)</h3>
+                    <p class="text-sm text-gray-400 mt-2">Government Girls College, Rewari, Haryana</p>
+                </div>
+                <p class="text-xs text-gray-500 mt-6 pt-4 border-t border-[#2d221f]">Status: Present Continuation</p>
+            </div>
+
+            <!-- Professional Training Card -->
+            <div class="chocolate-box rounded-2xl p-6 transition-all flex flex-col justify-between border">
+                <div>
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[10px] font-bold text-[#e5383b] tracking-widest uppercase">Professional Specialization</span>
+                        <span class="bg-amber-950/40 text-amber-500 text-[10px] font-bold px-2.5 py-1 rounded border border-amber-900/40 uppercase tracking-wide">
+                            Ongoing
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white leading-tight">Data Analytics Training</h3>
+                    <p class="text-sm text-gray-400 mt-2">Zillionsoftech IT Institute, Rewari</p>
+                </div>
+                <p class="text-xs text-gray-500 mt-6 pt-4 border-t border-[#2d221f]">Focus: Excel · SQL · Python · Power BI</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CLEAN LANGUAGES BAR -->
+    <section class="max-w-4xl mx-auto my-12 px-4 text-center">
+        <div class="chocolate-box rounded-xl px-6 py-3.5 inline-block mx-auto">
+            <p class="text-sm text-gray-300">🗣️ <span class="font-bold text-white ml-1">Languages:</span> English & Hindi</p>
+        </div>
+    </section>
+
+    <!-- NEW INTERACTIVE CONTACT SECTION -->
+    <section id="contact" class="max-w-3xl mx-auto my-20 px-4 text-center">
+        <h2 class="text-3xl font-bold mb-4 text-gradient">Contact Me</h2>
+        <p class="text-gray-400 mb-8 max-w-sm mx-auto">I am open to internships, learning opportunities, and entry-level Data Analyst roles</p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+            <a href="mailto:nikitagulia242@gmail.com" class="px-6 h-12 flex items-center bg-[#e5383b] hover:bg-[#ba181b] font-medium rounded-lg transition text-white shadow-lg shadow-red-950/40">
+                📧 Send Me an Email ↗
+            </a>
+            <a href="https://github.com" target="_blank" class="px-6 h-12 flex items-center border border-[#2b1f1d] bg-[#120d0b] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">
+                🐱 Visit My GitHub ↗
+            </a>
+        </div>
+    </section>
+
+    <!-- MINIMAL TECH FOOTER -->
+    <footer class="border-t border-[#2d221f] py-8 text-center text-xs text-gray-600 bg-[#060505]">
+        <p>© 2026 Designed & Built by Nikita. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
