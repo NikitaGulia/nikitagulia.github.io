@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nikita | Data Analyst Portfolio</title>
+    <title>Nikita Gulia | BCA &amp; Data Analytics Portfolio</title>
     <!-- Tailwind CSS for modern interactive styling -->
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -27,6 +27,7 @@
         }
         .text-gradient {
             background: linear-gradient(to right, #f39c12, #e5383b, #f15bb5);
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -34,6 +35,36 @@
             background-color: #060505;
             border: 1px dashed #42302c;
         }
+        .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(300px,.92fr);align-items:center;text-align:left}
+        .hero-copy{position:relative;z-index:1}.hero-kicker{display:flex;align-items:center;gap:10px;color:#c5aaa0;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}.hero-kicker:before{content:"";width:28px;height:1px;background:#f39c12}
+        .hero-name{font-size:clamp(3.7rem,8vw,6.6rem);line-height:.92;letter-spacing:-.075em;font-weight:900;margin:22px 0 18px}.hero-name span{display:block;color:#f4f3ee}.hero-name .name-accent{color:transparent;background:linear-gradient(100deg,#f39c12 5%,#e5383b 52%,#f15bb5);background-clip:text;-webkit-background-clip:text}
+        .hero-status{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:750;color:#f39c12;letter-spacing:.01em;margin:-5px 0 11px}
+        .hero-role{font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.25;font-weight:650;color:#f4f3ee;margin-bottom:16px}.hero-role em{font-style:normal;color:#f39c12}
+        .hero-actions{justify-content:flex-start}
+        .visual-stage{min-height:390px;display:grid;place-items:center;position:relative;padding:10px;overflow:visible;isolation:isolate}
+        .data-scene{width:min(100%,450px);height:360px;position:relative;perspective:1100px;display:grid;place-items:center}.data-scene:before{background:radial-gradient(circle,rgba(229,56,59,.09),transparent 68%);width:86%;height:68%;border:1px solid rgba(243,156,18,.22);box-shadow:0 0 28px rgba(229,56,59,.12),inset 0 0 24px rgba(243,156,18,.04)}
+        .data-scene:before,.data-scene:after{content:"";position:absolute;left:5%;top:20%;width:90%;height:62%;border:1px solid rgba(229,56,59,.3);border-radius:50%;transform:rotate(-23deg);box-shadow:0 0 20px rgba(229,56,59,.08),inset 0 0 16px rgba(229,56,59,.04);z-index:-1;animation:ringShimmer 5s ease-in-out infinite}
+        .data-scene:after{left:13%;top:24%;width:74%;height:53%;border-color:rgba(243,156,18,.27);transform:rotate(29deg);box-shadow:0 0 18px rgba(243,156,18,.08);animation-delay:-2.5s}
+        .laptop-float{position:absolute;left:50%;top:52%;width:min(83%,360px);transform:translate(-50%,-50%);animation:laptopHover 6s ease-in-out infinite;filter:drop-shadow(0 26px 24px rgba(0,0,0,.45));z-index:2}
+        .laptop-screen{position:relative;width:100%;aspect-ratio:1.48;padding:9px 9px 11px;border:1px solid #655047;border-bottom:3px solid #3a2a26;border-radius:13px 13px 5px 5px;background:linear-gradient(145deg,#493a34,#171210 46%,#3e302b);transform:rotateX(5deg) rotateY(-9deg);transform-style:preserve-3d;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 0 30px rgba(229,56,59,.12)}
+        .laptop-screen:before{content:"";position:absolute;top:3px;left:50%;width:3px;height:3px;border-radius:50%;background:#c9aaa0;box-shadow:0 0 6px #f39c12;z-index:2}
+        .dashboard-screen{height:100%;overflow:hidden;padding:9px;background:linear-gradient(145deg,#100d0c,#17110f);border:1px solid #392a24;border-radius:5px;color:#f4f3ee}
+        .dash-topline{display:flex;justify-content:space-between;align-items:center;height:15px;margin-bottom:7px;color:#b9aaa3;font-size:7px;letter-spacing:.09em;text-transform:uppercase}.dash-brand{display:flex;align-items:center;gap:5px;font-weight:800;color:#f4f3ee}.dash-brand i{width:7px;height:7px;border-radius:2px;background:linear-gradient(135deg,#f39c12,#e5383b);box-shadow:0 0 8px rgba(243,156,18,.55)}.dash-period{color:#f39c12}
+        .dash-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.dash-kpi{padding:6px 7px;border:1px solid #332722;background:linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.015));border-radius:4px}.dash-kpi small{display:block;color:#9b918d;font-size:6px;letter-spacing:.08em;text-transform:uppercase}.dash-kpi b{display:block;margin-top:3px;font-size:10px;line-height:1.1}.dash-kpi em{font-size:6px;font-style:normal;color:#f39c12;margin-left:2px}
+        .dash-charts{display:grid;grid-template-columns:1.65fr .8fr;gap:7px;margin-top:7px}.dash-panel{position:relative;min-width:0;height:91px;padding:6px;border:1px solid #332722;border-radius:4px;background:rgba(255,255,255,.025)}.chart-label{display:flex;justify-content:space-between;color:#c9bcb5;font-size:6px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}.chart-label span:last-child{color:#9b918d;font-weight:500}.line-chart{width:100%;height:52px;margin-top:4px;overflow:visible}.line-grid{stroke:rgba(255,255,255,.09);stroke-width:1}.line-path{fill:none;stroke:url(#lineGlow);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:240;stroke-dashoffset:240;animation:drawLine 2.4s .35s ease forwards, lineGlowPulse 3s 2.8s ease-in-out infinite}.line-area{fill:url(#areaGlow);opacity:.38}.line-point{fill:#f4f3ee;stroke:#e5383b;stroke-width:2;filter:drop-shadow(0 0 3px #f39c12)}
+        .donut-wrap{height:61px;display:grid;place-items:center;position:relative}.donut-chart{width:47px;height:47px;border-radius:50%;background:conic-gradient(#f39c12 0 34%,#e5383b 34% 64%,#f15bb5 64% 82%,#7545a5 82% 94%,#342721 94%);position:relative;transform:rotate(-32deg);animation:donutReveal 1.2s ease both}.donut-chart:after{content:"";position:absolute;inset:8px;border-radius:50%;background:#15100f;box-shadow:inset 0 1px 4px rgba(0,0,0,.6)}.donut-value{position:absolute;text-align:center;font-size:8px;font-weight:800;color:#f4f3ee}.donut-value small{display:block;font-size:5px;color:#9b918d;font-weight:500}
+        .dash-bars{height:27px;margin-top:6px;display:flex;align-items:flex-end;gap:5px;padding:0 5px 1px;border-bottom:1px solid #49352c;position:relative}.dash-bars:before{content:"WEEKLY VOLUME";position:absolute;top:0;left:0;color:#9b918d;font-size:5px;letter-spacing:.08em}.dash-bars i{display:block;flex:1;border-radius:2px 2px 0 0;transform-origin:bottom;background:linear-gradient(180deg,#f39c12,#e5383b);animation:miniBar .8s cubic-bezier(.2,.8,.2,1) both}.dash-bars i:nth-child(1){height:35%;animation-delay:.15s}.dash-bars i:nth-child(2){height:60%;animation-delay:.22s}.dash-bars i:nth-child(3){height:45%;animation-delay:.29s}.dash-bars i:nth-child(4){height:78%;animation-delay:.36s}.dash-bars i:nth-child(5){height:55%;animation-delay:.43s}.dash-bars i:nth-child(6){height:92%;animation-delay:.5s}.dash-bars i:nth-child(7){height:70%;animation-delay:.57s}
+        .laptop-base{position:relative;width:110%;height:16px;margin-left:-5%;background:linear-gradient(180deg,#746057 0%,#3a2d28 35%,#1b1513 100%);clip-path:polygon(5% 0,95% 0,100% 78%,97% 100%,3% 100%,0 78%);border-radius:0 0 8px 8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}.laptop-base:after{content:"";position:absolute;left:42%;top:1px;width:16%;height:4px;border-radius:0 0 5px 5px;background:linear-gradient(180deg,#211917,#4c3a34)}
+        .glass-card{position:absolute;z-index:3;padding:10px 12px;border:1px solid rgba(244,243,238,.18);border-radius:9px;background:linear-gradient(135deg,rgba(43,32,31,.82),rgba(20,15,16,.72));box-shadow:0 10px 28px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.09);backdrop-filter:blur(10px);color:#f4f3ee;animation:cardDrift 5s ease-in-out infinite}.glass-card small{display:block;color:#b9aaa3;font-size:7px;letter-spacing:.14em;text-transform:uppercase}.glass-card strong{display:block;margin-top:4px;font-size:12px;letter-spacing:-.02em}.glass-card em{font-size:8px;font-style:normal;color:#f39c12}.growth-card{left:0;top:57px;animation-delay:-1s}.growth-card strong{color:#f4f3ee}.insight-card{right:-2px;top:66px;animation-delay:-3s}.insight-card strong{color:#f15bb5}.skill-card{left:13px;bottom:43px;animation-delay:-2.2s}.skill-card strong{font-size:9px;white-space:nowrap;color:#f4f3ee}
+        .data-cube{position:absolute;width:18px;height:18px;z-index:1;transform-style:preserve-3d;background:linear-gradient(135deg,rgba(243,156,18,.82),rgba(229,56,59,.66));border:1px solid rgba(255,255,255,.32);box-shadow:0 0 18px rgba(229,56,59,.3);animation:cubeDrift 6s ease-in-out infinite}.cube-one{right:13%;top:24%;transform:rotate(28deg) skewY(-8deg)}.cube-two{left:19%;bottom:18%;width:12px;height:12px;background:linear-gradient(135deg,rgba(241,91,181,.86),rgba(117,69,165,.65));animation-delay:-2.6s}.cube-three{right:17%;bottom:19%;width:9px;height:9px;background:linear-gradient(135deg,rgba(243,156,18,.9),rgba(241,91,181,.7));animation-delay:-4s}
+        @keyframes laptopHover{0%,100%{transform:translate(-50%,-50%) rotateX(1deg) rotateY(-7deg) rotateZ(-1deg)}50%{transform:translate(-50%,calc(-50% - 7px)) rotateX(3deg) rotateY(-10deg) rotateZ(-.3deg)}}@keyframes cardDrift{0%,100%{translate:0 0}50%{translate:0 -7px}}@keyframes cubeDrift{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -11px;rotate:38deg}}@keyframes ringShimmer{0%,100%{opacity:.52;filter:brightness(.85)}50%{opacity:1;filter:brightness(1.35)}}@keyframes drawLine{to{stroke-dashoffset:0}}@keyframes lineGlowPulse{50%{filter:drop-shadow(0 0 4px rgba(241,91,181,.75))}}@keyframes donutReveal{from{clip-path:inset(0 0 100% 0);opacity:.2}to{clip-path:inset(0);opacity:1}}@keyframes miniBar{from{transform:scaleY(.05);opacity:.3}to{transform:scaleY(1);opacity:1}}
+        .skill-pill{display:inline-flex;width:100%;align-items:center;gap:8px;padding:8px 10px;border-radius:10px;border:1px solid #2d221f;background:rgba(244,243,238,.025);color:#c9c2be;text-decoration:none;transition:.25s}.skill-pill:hover{color:#fff;border-color:#e5383b;transform:translateY(-2px);background:rgba(229,56,59,.12)}.skill-pill span{color:#e5383b}.skill-pill svg{width:12px;margin-left:auto;opacity:.55}
+        .project-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.filter-btn{border:1px solid #2d221f;background:#130e0c;color:#b9b1ad;border-radius:999px;padding:9px 14px;font-size:12px;font-weight:700;cursor:pointer;transition:.25s}.filter-btn:hover,.filter-btn.active{color:#fff;border-color:#e5383b;background:rgba(229,56,59,.12);transform:translateY(-1px)}
+        .project-card{background:linear-gradient(145deg,#191412,#130e0c);border:1px solid #2d221f;transition:.35s}.project-card:hover{transform:translateY(-7px);border-color:#e5383b;box-shadow:0 18px 38px rgba(229,56,59,.12)}.project-card.hidden-card{display:none}.project-card.entering{animation:cardEnter .42s ease both}@keyframes cardEnter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+        .project-thumb{height:175px;width:100%;overflow:hidden;background:#090807;border-bottom:1px solid #2d221f}.project-thumb svg{width:100%;height:100%}.impact{border-left:2px solid #f39c12;padding-left:9px;color:#d0c8c3;font-size:12px;margin-top:10px}
+        @media(max-width:768px){.nav-links{gap:14px!important;overflow-x:auto!important;white-space:nowrap}.nav-links a{flex:none}.hero-grid{grid-template-columns:1fr;text-align:center}.hero-kicker{justify-content:center}.hero-actions{justify-content:center}.visual-stage{min-height:340px}.data-scene{height:330px;max-width:430px}.laptop-float{width:min(80%,340px)}.growth-card{left:2px;top:48px}.insight-card{right:0;top:56px}.skill-card{left:7px;bottom:28px}}
+        @media(max-width:420px){.data-scene{height:300px}.laptop-float{width:79%}.laptop-screen{padding:7px 7px 9px}.dashboard-screen{padding:6px}.dash-panel{height:82px}.line-chart{height:45px}.dash-bars{height:23px}.glass-card{padding:8px 9px}.glass-card strong{font-size:10px}.skill-card strong{font-size:8px}}
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
     </style>
 </head>
 <body class="font-sans antialiased selection:bg-[#e5383b] selection:text-white premium-bg min-h-screen">
@@ -42,8 +73,8 @@
     <nav class="sticky top-0 z-50 bg-[#0d0b0a]/90 backdrop-blur-md border-b border-[#2d221f]">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16">
-                <span class="text-xl font-bold tracking-wider text-gradient">NIKITA</span>
-                <div class="flex space-x-6 text-sm font-medium text-gray-400">
+                <span class="text-xl font-bold tracking-wider text-gradient">NIKITA GULIA</span>
+                <div class="nav-links flex space-x-6 text-sm font-medium text-gray-400">
                     <a href="#about" class="hover:text-[#f39c12] transition">About</a>
                     <a href="#skills" class="hover:text-[#f39c12] transition">Skills</a>
                     <a href="#projects" class="hover:text-[#f39c12] transition">Projects</a>
@@ -55,35 +86,67 @@
     </nav>
 
     <!-- HERO SECTION -->
-    <header id="about" class="max-w-5xl mx-auto pt-24 pb-16 px-4 text-center">
-        <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight mb-4">
-            Hello, I'm <span class="text-gradient">Nikita</span>
-        </h1>
-        <p class="text-2xl sm:text-3xl font-semibold text-[#f39c12] tracking-wide max-w-2xl mx-auto mb-6">
-            Aspiring Data Analyst
-        </p>
-        
-        <!-- ABOUT ME SECTION -->
-        <p class="text-gray-400 leading-relaxed text-base max-w-3xl mx-auto mb-10">
-            I am a dedicated BCA student with a profound passion for Data Analytics, structural problem solving, and technological innovation. I specialize in identifying intricate patterns, translating raw organizational information, and assembling interactive visual models to optimize quantitative processes.
-        </p>
-        
-        <div class="flex justify-center space-x-4">
-            <a href="#projects" class="px-6 h-12 flex items-center bg-[#e5383b] hover:bg-[#ba181b] font-medium rounded-lg transition-all shadow-lg shadow-red-950/40">
-                Explore My 11 Projects ↗
-            </a>
-            <a href="https://github.com/NikitaGulia" target="_blank" class="px-6 h-12 flex items-center border border-[#2d221f] bg-[#130e0c] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">
-                GitHub Profile ↗
-            </a>
+    <header id="about" class="max-w-5xl mx-auto pt-24 pb-16 px-4">
+        <div class="hero-grid gap-8">
+            <div class="hero-copy">
+                <p class="hero-kicker">Hello, I'm</p>
+                <h1 class="hero-name"><span>Nikita</span><span class="name-accent">Gulia</span></h1>
+                <p class="hero-status">Aspiring Data Analyst</p>
+                <p class="hero-role">I turn raw data into <em>clear ideas.</em></p>
+                <p class="text-gray-400 leading-relaxed text-base mb-10 max-w-xl">
+                    I'm pursuing BCA and learning data analytics. I enjoy finding useful patterns in data and presenting them through simple reports and dashboards.
+                </p>
+                <div class="flex hero-actions space-x-4">
+                    <a href="#projects" class="px-6 h-12 flex items-center bg-[#e5383b] hover:bg-[#ba181b] font-medium rounded-lg transition-all shadow-lg shadow-red-950/40">View My Projects ↗</a>
+                    <a href="https://github.com/NikitaGulia" target="_blank" class="px-6 h-12 flex items-center border border-[#2d221f] bg-[#130e0c] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">GitHub Profile ↗</a>
+                </div>
+            </div>
+            <div class="visual-stage" aria-label="Premium animated 3D laptop with a data analytics dashboard">
+                <div class="data-scene">
+                    <div class="data-cube cube-one" aria-hidden="true"></div>
+                    <div class="data-cube cube-two" aria-hidden="true"></div>
+                    <div class="data-cube cube-three" aria-hidden="true"></div>
+                    <div class="laptop-float">
+                        <div class="laptop-screen">
+                            <div class="dashboard-screen">
+                                <div class="dash-topline"><span class="dash-brand"><i></i>INSIGHT / STUDIO</span><span class="dash-period">OVERVIEW&nbsp; · &nbsp;2026</span></div>
+                                <div class="dash-kpis">
+                                    <div class="dash-kpi"><small>Revenue</small><b>₹8.42M <em>+12%</em></b></div>
+                                    <div class="dash-kpi"><small>Orders</small><b>2,481 <em>+8%</em></b></div>
+                                    <div class="dash-kpi"><small>Growth</small><b>18.6% <em>+4%</em></b></div>
+                                </div>
+                                <div class="dash-charts">
+                                    <div class="dash-panel">
+                                        <div class="chart-label"><span>Performance trend</span><span>Jan — Jun</span></div>
+                                        <svg class="line-chart" viewBox="0 0 160 60" preserveAspectRatio="none" role="img" aria-label="Animated rising line graph">
+                                            <defs><linearGradient id="lineGlow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f39c12"/><stop offset=".55" stop-color="#e5383b"/><stop offset="1" stop-color="#f15bb5"/></linearGradient><linearGradient id="areaGlow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e5383b" stop-opacity=".32"/><stop offset="1" stop-color="#e5383b" stop-opacity="0"/></linearGradient></defs>
+                                            <path class="line-grid" d="M0 12H160M0 30H160M0 48H160"/><path class="line-area" d="M4 48 C18 45 18 37 31 39 S48 30 58 34 S76 21 88 26 S105 19 116 21 S137 7 156 9 V60 H4Z"/><path class="line-path" d="M4 48 C18 45 18 37 31 39 S48 30 58 34 S76 21 88 26 S105 19 116 21 S137 7 156 9"/><circle class="line-point" cx="156" cy="9" r="3"/>
+                                        </svg>
+                                    </div>
+                                    <div class="dash-panel">
+                                        <div class="chart-label"><span>Segments</span><span>Mix</span></div>
+                                        <div class="donut-wrap"><div class="donut-chart"></div><div class="donut-value">84%<small>on track</small></div></div>
+                                    </div>
+                                </div>
+                                <div class="dash-bars" role="img" aria-label="Animated colorful bar chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                            </div>
+                        </div>
+                        <div class="laptop-base"></div>
+                    </div>
+                    <div class="glass-card growth-card"><small>Monthly growth</small><strong>+18.4% <em>↗ steady trend</em></strong></div>
+                    <div class="glass-card insight-card"><small>Data story</small><strong>Patterns → insights</strong></div>
+                    <div class="glass-card skill-card"><small>My toolkit</small><strong>Excel · SQL · Python · Power BI</strong></div>
+                </div>
+            </div>
         </div>
     </header>
 
-    <!-- CAREER OBJECTIVE SECTION -->
+    <!-- ABOUT ME SECTION -->
     <section class="max-w-4xl mx-auto my-6 px-4">
         <div class="chocolate-box rounded-2xl p-8 text-center transition-all">
-            <h2 class="text-xs font-bold text-[#e5383b] uppercase tracking-widest mb-3">Career Objective</h2>
-            <p class="text-gray-300 leading-relaxed text-base italic">
-                "To begin my career as a Data Analyst, where I can apply my knowledge of Excel, SQL, Python, and data analysis to solve problems, gain practical experience, and contribute to data-driven business decisions while continuously improving my skills."
+            <h2 class="text-xs font-bold text-[#e5383b] uppercase tracking-widest mb-3">A little about me</h2>
+            <p class="text-gray-300 leading-relaxed text-base max-w-3xl mx-auto">
+                I’m a BCA student building my skills in data analysis. I work with Excel, SQL, Python and Power BI in my projects, and I’m learning how to turn information into clear, useful insights.
             </p>
         </div>
     </section>
@@ -91,7 +154,7 @@
     <!-- 4-COLUMN VERTICAL TECHNICAL SKILLS SECTION -->
     <section id="skills" class="max-w-6xl mx-auto my-24 px-4">
         <h2 class="text-3xl font-bold mb-2 text-center sm:text-left text-gradient inline-block">Technical Skills</h2>
-        <p class="text-gray-500 mb-10 text-center sm:text-left text-sm">Structured architectural framework of tools and processing competencies.</p>
+        <p class="text-gray-500 mb-10 text-center sm:text-left text-sm">Tools I use to explore, organize and present data.</p>
         
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             
@@ -100,10 +163,10 @@
                 <div class="text-[#f39c12] text-2xl mb-4">🐍</div>
                 <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Programming</h3>
                 <ul class="space-y-3 text-sm text-gray-400 flex-grow">
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Python</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Pandas</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> NumPy</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Tkinter (GUI)</li>
+                    <li><a class="skill-pill" href="https://www.python.org/" target="_blank" rel="noopener noreferrer"><span>▪</span> Python <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://pandas.pydata.org/" target="_blank" rel="noopener noreferrer"><span>▪</span> Pandas <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://numpy.org/" target="_blank" rel="noopener noreferrer"><span>▪</span> NumPy <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://docs.python.org/3/library/tkinter.html" target="_blank" rel="noopener noreferrer"><span>▪</span> Tkinter (GUI) <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
                 </ul>
             </div>
 
@@ -112,11 +175,11 @@
                 <div class="text-[#f39c12] text-2xl mb-4">📊</div>
                 <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Data Analytics</h3>
                 <ul class="space-y-3 text-sm text-gray-400 flex-grow">
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> MySQL & SQL</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> MS Excel</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Power BI (Basic)</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> DAX & Power Query</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Data Cleaning</li>
+                    <li><a class="skill-pill" href="https://www.mysql.com/" target="_blank" rel="noopener noreferrer"><span>▪</span> MySQL &amp; SQL <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noopener noreferrer"><span>▪</span> MS Excel <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://powerbi.microsoft.com/" target="_blank" rel="noopener noreferrer"><span>▪</span> Power BI (Basic) <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://learn.microsoft.com/en-us/power-query/" target="_blank" rel="noopener noreferrer"><span>▪</span> DAX &amp; Power Query <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://pandas.pydata.org/docs/user_guide/missing_data.html" target="_blank" rel="noopener noreferrer"><span>▪</span> Data Cleaning <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
                 </ul>
             </div>
 
@@ -125,10 +188,10 @@
                 <div class="text-[#f39c12] text-2xl mb-4">⚙️</div>
                 <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Development Tools</h3>
                 <ul class="space-y-3 text-sm text-gray-400 flex-grow">
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> VS Code</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Jupyter Notebook</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Anaconda</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Git & GitHub</li>
+                    <li><a class="skill-pill" href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer"><span>▪</span> VS Code <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://jupyter.org/" target="_blank" rel="noopener noreferrer"><span>▪</span> Jupyter Notebook <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://www.anaconda.com/" target="_blank" rel="noopener noreferrer"><span>▪</span> Anaconda <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://github.com/" target="_blank" rel="noopener noreferrer"><span>▪</span> Git &amp; GitHub <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
                 </ul>
             </div>
 
@@ -137,22 +200,31 @@
                 <div class="text-[#f39c12] text-2xl mb-4">🗄️</div>
                 <h3 class="text-lg font-bold text-white mb-4 border-b border-[#2d221f] pb-2">Data Processing</h3>
                 <ul class="space-y-3 text-sm text-gray-400 flex-grow">
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> File Handling</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Data Processing</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> CRUD Operations</li>
-                    <li class="flex items-center gap-2"><span class="text-[#e5383b]">▪</span> Database Fundamentals</li>
+                    <li><a class="skill-pill" href="https://docs.python.org/3/tutorial/inputoutput.html" target="_blank" rel="noopener noreferrer"><span>▪</span> File Handling <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://pandas.pydata.org/docs/user_guide/index.html" target="_blank" rel="noopener noreferrer"><span>▪</span> Data Processing <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer"><span>▪</span> CRUD Operations <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
+                    <li><a class="skill-pill" href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer"><span>▪</span> Database Fundamentals <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" aria-hidden="true"><path d="M6 3h7v7M13 3l-8 8"/></svg></a></li>
                 </ul>
             </div>
 
         </div>
     </section>
 
-    <!-- 11 UNIQUE & PROFESSIONAL PROJECTS GRID -->
+    <!-- 20 UNIQUE & PROFESSIONAL PROJECTS GRID -->
     <section id="projects" class="max-w-6xl mx-auto my-20 px-4">
         <h2 class="text-3xl font-bold mb-2 text-center sm:text-left text-gradient">Featured Projects</h2>
-        <p class="text-gray-400 mb-10 text-center sm:text-left">Explore my 11 tailored data analytics and software applications built with modern tech stacks.</p>
+        <p class="text-gray-400 mb-10 text-center sm:text-left">Explore two interactive analytics case studies with synthetic datasets, dashboards, data models and reusable DAX measures.</p>
+        <div class="project-filters" id="projectFilters" aria-label="Filter projects">
+            <button class="filter-btn active" data-filter="all">All (20)</button>
+            <button class="filter-btn" data-filter="powerbi">Power BI (4)</button>
+            <button class="filter-btn" data-filter="excel">MS Excel (4)</button>
+            <button class="filter-btn" data-filter="python-pandas">Python &amp; Pandas (4)</button>
+            <button class="filter-btn" data-filter="numpy">NumPy (2)</button>
+            <button class="filter-btn" data-filter="mysql">MySQL (3)</button>
+            <button class="filter-btn" data-filter="fullstack">Python + MySQL + Tkinter (3)</button>
+        </div>
         
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div id="projectGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             
             <!-- Project 1: Excel Sales Dashboard -->
             <div class="chocolate-card rounded-xl overflow-hidden border flex flex-col justify-between">
@@ -353,6 +425,105 @@
                 </div>
             </div>
 
+            <!-- Project 12: Power BI HR Dashboard -->
+            <article class="project-card rounded-xl overflow-hidden flex flex-col justify-between" data-category="powerbi">
+                <div>
+                    <div class="project-thumb">
+                        <svg viewBox="0 0 360 175">
+                            <rect width="360" height="175" fill="#090807"/>
+                            <rect x="18" y="18" width="324" height="139" rx="10" fill="#191412" stroke="#2d221f"/>
+                            <rect x="32" y="32" width="92" height="34" rx="6" fill="#241b18"/>
+                            <text x="42" y="46" fill="#f39c12" font-size="9">ATTRITION RATE</text>
+                            <text x="42" y="59" fill="#fff" font-size="15">12.8%</text>
+                            <rect x="136" y="32" width="92" height="34" rx="6" fill="#241b18"/>
+                            <text x="146" y="46" fill="#f15bb5" font-size="9">EMPLOYEES</text>
+                            <text x="146" y="59" fill="#fff" font-size="15">1,248</text>
+                            <rect x="240" y="32" width="88" height="34" rx="6" fill="#241b18"/>
+                            <text x="250" y="46" fill="#f39c12" font-size="9">RETENTION</text>
+                            <text x="250" y="59" fill="#fff" font-size="15">87.2%</text>
+                            <rect x="32" y="82" width="180" height="58" rx="6" fill="#100d0c"/>
+                            <path d="M42 128L62 115L82 121L102 96L122 104L142 86L162 92L192 74" fill="none" stroke="#e5383b" stroke-width="4"/>
+                            <rect x="226" y="82" width="102" height="58" rx="6" fill="#100d0c"/>
+                            <circle cx="277" cy="111" r="22" fill="none" stroke="#2d221f" stroke-width="8"/>
+                            <path d="M277 89a22 22 0 0 1 19 33" fill="none" stroke="#f39c12" stroke-width="8"/>
+                        </svg>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-1 rounded">Power BI</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-1 rounded">HR Analytics</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">HR Attrition &amp; Retention Dashboard</h3>
+                        <p class="text-sm text-gray-400 mt-2">Analyzed workforce demographics, tenure, compensation, and role-level churn with drill-through employee insights.</p>
+                        <p class="impact"><b>Impact:</b> Identified a 14% early-tenure risk segment and estimated 120 avoidable hires annually.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com/NikitaGulia/hr-attrition-retention-dashboard" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] py-2.5 rounded text-gray-300">View on GitHub ↗</a>
+                </div>
+            </article>
+
+            <!-- Project 13: Power BI Supply Chain Dashboard -->
+            <article class="project-card rounded-xl overflow-hidden flex flex-col justify-between" data-category="powerbi">
+                <div>
+                    <div class="project-thumb">
+                        <svg viewBox="0 0 360 175">
+                            <rect width="360" height="175" fill="#090807"/>
+                            <rect x="18" y="18" width="324" height="139" rx="10" fill="#191412" stroke="#2d221f"/>
+                            <text x="32" y="43" fill="#fff" font-size="12">SUPPLY CHAIN CONTROL</text>
+                            <rect x="32" y="82" width="52" height="44" fill="#e5383b"/>
+                            <rect x="96" y="66" width="52" height="60" fill="#f15bb5"/>
+                            <rect x="160" y="95" width="52" height="31" fill="#e5383b"/>
+                            <rect x="224" y="54" width="52" height="72" fill="#f39c12"/>
+                            <rect x="288" y="74" width="40" height="52" fill="#e5383b"/>
+                            <path d="M32 138H328" stroke="#42302c"/>
+                        </svg>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-1 rounded">Power BI</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-1 rounded">Supply Chain</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Supply Chain Analytics Dashboard</h3>
+                        <p class="text-sm text-gray-400 mt-2">Tracked inventory aging, supplier lead time, fill rates, warehouse capacity, and delivery performance.</p>
+                        <p class="impact"><b>Impact:</b> Revealed bottleneck routes and stock risks, supporting an estimated 18% inventory reduction.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com/NikitaGulia/supply-chain-analytics-dashboard" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] py-2.5 rounded text-gray-300">View on GitHub ↗</a>
+                </div>
+            </article>
+
+            <!-- Project 14: Financial KPI Tracker -->
+            <article class="project-card rounded-xl overflow-hidden flex flex-col justify-between" data-category="powerbi">
+                <div>
+                    <div class="project-thumb">
+                        <svg viewBox="0 0 360 175">
+                            <rect width="360" height="175" fill="#090807"/>
+                            <rect x="18" y="18" width="324" height="139" rx="10" fill="#191412" stroke="#2d221f"/>
+                            <rect x="32" y="32" width="96" height="42" rx="7" fill="#100d0c"/>
+                            <text x="42" y="48" fill="#9b918d" font-size="8">NET PROFIT</text>
+                            <text x="42" y="64" fill="#f39c12" font-size="15">₹42.6L</text>
+                            <rect x="132" y="32" width="96" height="42" rx="7" fill="#100d0c"/>
+                            <text x="142" y="48" fill="#9b918d" font-size="8">MARGIN</text>
+                            <text x="142" y="64" fill="#fff" font-size="15">23.4%</text>
+                            <path d="M32 134C62 118 78 122 104 105S150 114 176 92S216 96 240 78S286 68 328 55" fill="none" stroke="#e5383b" stroke-width="4"/>
+                        </svg>
+                    </div>
+                    <div class="p-5">
+                        <div class="flex gap-2 mb-3">
+                            <span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-1 rounded">Power BI</span>
+                            <span class="bg-[#2b1f1d] text-gray-300 text-[10px] px-2 py-1 rounded">DAX &amp; Finance</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-white">Financial KPI Tracker</h3>
+                        <p class="text-sm text-gray-400 mt-2">Built executive views for revenue, margin, cash flow, budget variance, and department performance.</p>
+                        <p class="impact"><b>Impact:</b> Reduced reporting time by 70% and exposed ₹6.8L in overspending.</p>
+                    </div>
+                </div>
+                <div class="p-5 pt-0">
+                    <a href="https://github.com/NikitaGulia/financial-kpi-tracker" target="_blank" class="w-full text-center block text-xs bg-[#2b1f1d] hover:bg-[#e5383b] py-2.5 rounded text-gray-300">View on GitHub ↗</a>
+                </div>
+            </article>
         </div>
     </section>
 
@@ -411,7 +582,7 @@
             <a href="mailto:nikitagulia242@gmail.com" class="px-6 h-12 flex items-center bg-[#e5383b] hover:bg-[#ba181b] font-medium rounded-lg transition text-white shadow-lg shadow-red-950/40">
                 📧 Send Me an Email ↗
             </a>
-            <a href="https://github.com" target="_blank" class="px-6 h-12 flex items-center border border-[#2b1f1d] bg-[#120d0b] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">
+            <a href="https://github.com/NikitaGulia" target="_blank" rel="noopener noreferrer" class="px-6 h-12 flex items-center border border-[#2d221f] bg-[#120d0b] hover:bg-[#191412] font-medium rounded-lg transition text-gray-300">
                 🐱 Visit My GitHub ↗
             </a>
         </div>
@@ -422,5 +593,7 @@
         <p>© 2026 Designed & Built by Nikita. All Rights Reserved.</p>
     </footer>
 
+    <script src="portfolio-projects.js"></script>
 </body>
 </html>
+
