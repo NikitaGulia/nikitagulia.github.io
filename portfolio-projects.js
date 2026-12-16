@@ -4,30 +4,36 @@
   if (!grid || !filters) return;
 
   const projects = [
-    {
-      category: 'workforce',
-      title: 'HR Attrition & Workforce Analytics',
-      tag: 'Workforce Analytics · DAX · Interactive Web Dashboard',
-      description: 'Explore attrition by department, tenure, gender and overtime using a synthetic workforce dataset, dynamic KPI cards, charts and slicers.',
-      repo: 'https://github.com/NikitaGulia/HR-Attrition-Workforce-Analytics-Dashboard',
-      dashboard: 'https://nikitagulia.github.io/HR-Attrition-Workforce-Analytics-Dashboard/dashboard/',
-      screenshot: 'https://raw.githubusercontent.com/NikitaGulia/HR-Attrition-Workforce-Analytics-Dashboard/main/screenshots/dashboard-overview.png',
-      color: '#34d399',
-    },
-    {
-      category: 'python-pandas',
-      title: 'Sales Performance Analytics',
-      tag: 'Python · DAX · Interactive Dashboard',
-      description: 'Analyze revenue, gross profit, margin, product mix and regional trends with responsive KPI cards, charts and interactive filters.',
-      repo: 'https://github.com/NikitaGulia/Sales-Performance-Analytics',
-      dashboard: 'https://nikitagulia.github.io/Sales-Performance-Analytics/dashboard/',
-      screenshot: 'https://raw.githubusercontent.com/NikitaGulia/Sales-Performance-Analytics/main/screenshots/dashboard-overview.png',
-      color: '#c4a5fd'
-    }
-  ];
+    { category: 'powerbi', title: 'HR Attrition & Workforce Analytics Dashboard', tag: 'Power BI · DAX', description: 'Interactive synthetic workforce dashboard with department, tenure, gender and overtime filters.', repo: 'HR-Attrition-Workforce-Analytics-Dashboard', dashboard: 'https://nikitagulia.github.io/HR-Attrition-Workforce-Analytics-Dashboard/dashboard/', screenshot: 'HR-Attrition-Workforce-Analytics-Dashboard' },
+    { category: 'powerbi', title: 'Supply Chain & Logistics Performance Tracker', tag: 'Power BI · DAX', description: 'Explore supplier, warehouse, inventory, fulfillment and delivery performance.', repo: 'supply-chain-logistics-performance-tracker' },
+    { category: 'powerbi', title: 'Financial Revenue & Profit Margin KPI Dashboard', tag: 'Power BI · DAX', description: 'Review fictional revenue, expenses, margins and budget-versus-actual measures.', repo: 'financial-revenue-profit-margin-dashboard' },
+    { category: 'powerbi', title: 'Healthcare Patient Flow & Diagnostics Insights', tag: 'Power BI · DAX', description: 'Analyze synthetic, de-identified visits, wait times, length of stay and return patterns.', repo: 'healthcare-patient-flow-diagnostics' },
+    { category: 'excel', title: 'Raw Data Analysis & Sales Dashboard', tag: 'Excel · PivotTables', description: 'Clean fictional sales records and compare regions, products and monthly trends.', repo: 'raw-data-analysis-sales-dashboard' },
+    { category: 'excel', title: 'Sales Performance Dashboard', tag: 'Excel · Sales Analytics', description: 'Interactive sales KPIs, revenue trend, product mix and region filters using synthetic order data.', repo: 'Sales-Performance-Analytics', dashboard: 'https://nikitagulia.github.io/Sales-Performance-Analytics/dashboard/', screenshot: 'Sales-Performance-Analytics' },
+    { category: 'excel', title: 'E-commerce Data & Dashboard Analysis', tag: 'Excel · E-commerce', description: 'Explore synthetic order volume, category mix, regions and order status.', repo: 'ecommerce-data-dashboard-analysis' },
+    { category: 'excel', title: 'Automated Inventory & Demand Forecasting Model', tag: 'Excel · Forecasting', description: 'Model synthetic demand, stock coverage, reorder points and seasonal planning.', repo: 'automated-inventory-demand-forecasting' },
+    { category: 'python-pandas', title: 'Advanced Data Wrangling Framework', tag: 'Python · Pandas', description: 'Reusable CSV profiling, validation, normalization and data-quality checks.', repo: 'advanced-data-wrangling-framework' },
+    { category: 'python-pandas', title: 'Dataset Merging & Aggregation System', tag: 'Python · Pandas', description: 'Practice validated joins and summaries across order and lookup tables.', repo: 'dataset-merging-aggregation-system' },
+    { category: 'python-pandas', title: 'Statistical GroupBy Processing Tool', tag: 'Python · Pandas', description: 'Compare grouped distributions with robust statistics and outlier checks.', repo: 'statistical-groupby-processing-tool' },
+    { category: 'python-pandas', title: 'E-Commerce Customer Segmentation RFM Analysis', tag: 'Python · Pandas · RFM', description: 'Calculate recency, frequency and monetary features on fictional transactions.', repo: 'ecommerce-customer-rfm-segmentation' },
+    { category: 'numpy', title: 'Business Metrics Array Computations', tag: 'Python · NumPy', description: 'Vectorized growth, margin, cumulative-total and variance calculations.', repo: 'business-metrics-array-computations' },
+    { category: 'numpy', title: 'Monte Carlo Stock Risk & Portfolio Simulation', tag: 'Python · NumPy', description: 'Reproducible simulation mechanics for hypothetical returns and drawdowns.', repo: 'monte-carlo-stock-risk-portfolio-simulation' },
+    { category: 'mysql', title: 'Relational Database Connector Interface', tag: 'Python · MySQL', description: 'Database connection patterns and parameterized reads for sample relational data.', repo: 'relational-database-connector-interface' },
+    { category: 'mysql', title: 'Automated SQL Database CRUD Pipeline', tag: 'MySQL · SQL', description: 'Transactional CRUD, constraints, joins and inventory reporting patterns.', repo: 'automated-sql-crud-pipeline' },
+    { category: 'mysql', title: 'Banking Fraud Detection & Stored Procedures System', tag: 'MySQL · SQL', description: 'Explainable rule-based review of entirely synthetic transactions.', repo: 'banking-fraud-detection-stored-procedures' },
+    { category: 'fullstack', title: 'Student Management System Console', tag: 'Python · SQLite · CLI', description: 'Console CRUD workflow with validation for fictional student records.', repo: 'student-management-system-console' },
+    { category: 'fullstack', title: 'Student Management System GUI', tag: 'Python · Tkinter · SQLite', description: 'Desktop form workflow for fictional student and course records.', repo: 'student-management-system-gui' },
+    { category: 'fullstack', title: 'Retail Inventory & Billing Desktop App', tag: 'Python · Tkinter · SQLite', description: 'Desktop checkout arithmetic, inventory movements and low-stock workflow.', repo: 'retail-inventory-billing-desktop-app' }
+  ].map(project => ({
+    ...project,
+    repo: `https://github.com/NikitaGulia/${project.repo}`,
+    repoAvailable: new Set(['HR-Attrition-Workforce-Analytics-Dashboard', 'supply-chain-logistics-performance-tracker', 'financial-revenue-profit-margin-dashboard', 'healthcare-patient-flow-diagnostics', 'raw-data-analysis-sales-dashboard', 'Sales-Performance-Analytics', 'ecommerce-data-dashboard-analysis', 'automated-inventory-demand-forecasting', 'advanced-data-wrangling-framework']).has(project.repo),
+    screenshot: project.screenshot ? `https://raw.githubusercontent.com/NikitaGulia/${project.screenshot}/main/screenshots/dashboard-overview.png` : null,
+    color: { powerbi: '#34d399', excel: '#83d39a', 'python-pandas': '#f4c46a', numpy: '#69b8ef', mysql: '#a99aff', fullstack: '#f187a9' }[project.category]
+  }));
 
   filters.innerHTML = '';
-  const filterNames = { all: 'All projects', workforce: 'Workforce Analytics', 'python-pandas': 'Python & Analytics' };
+  const filterNames = { all: 'All', powerbi: 'Power BI', excel: 'MS Excel', 'python-pandas': 'Python & Pandas', numpy: 'NumPy', mysql: 'MySQL', fullstack: 'Python + MySQL + Tkinter' };
   Object.entries(filterNames).forEach(([category, label], index) => {
     const button = document.createElement('button');
     button.className = `filter-btn${index === 0 ? ' active' : ''}`;
@@ -49,15 +55,24 @@
     const card = document.createElement('article');
     card.className = 'project-card rounded-xl overflow-hidden flex flex-col justify-between';
     card.dataset.category = project.category;
+    const preview = project.screenshot
+      ? `<img src="${project.screenshot}" alt="${project.title} interactive dashboard screenshot" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;opacity:.92">`
+      : `<div style="height:100%;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 115%,${project.color}35,transparent 65%),#0b0909"><div style="width:80%;padding:16px;border:1px solid #332a36;border-radius:12px;background:#111014"><div style="font-size:9px;color:${project.color};letter-spacing:.14em;text-transform:uppercase">${project.tag}</div><div style="font-size:19px;color:#f4f3ee;font-weight:800;margin:10px 0">${project.title}</div><div style="height:26px;display:flex;align-items:end;gap:6px;border-bottom:1px solid #463c47">${[34,59,46,74,55,92,68].map(height => `<i style="height:${height}%;flex:1;background:linear-gradient(180deg,${project.color},#e5383b);border-radius:3px 3px 0 0"></i>`).join('')}</div></div></div>`;
+    const dashboard = project.dashboard
+      ? `<a href="${project.dashboard}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-[#e5383b] hover:bg-[#ba181b] text-white transition">Open dashboard ↗</a>`
+      : '';
+    const repository = project.repoAvailable
+      ? `<a href="${project.repo}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white text-gray-300 transition">GitHub repository ↗</a>`
+      : `<span aria-disabled="true" title="GitHub temporarily rate-limited repository creation" class="flex items-center justify-center bg-[#191412] text-gray-500 border border-[#2d221f]">GitHub link pending</span>`;
     card.innerHTML = `
       <div>
         <div class="project-thumb" style="position:relative;background:radial-gradient(ellipse at 50% 120%,${project.color}25,transparent 65%),#090807">
-          <img src="${project.screenshot}" alt="${project.title} interactive dashboard screenshot" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top;opacity:.92">
-          <span style="position:absolute;right:10px;top:10px;padding:5px 8px;border:1px solid ${project.color}66;border-radius:999px;background:#0d0b0add;color:${project.color};font-size:8px;letter-spacing:.12em;font-weight:800">LIVE DASHBOARD</span>
+          ${preview}
+          ${project.dashboard ? `<span style="position:absolute;right:10px;top:10px;padding:5px 8px;border:1px solid ${project.color}66;border-radius:999px;background:#0d0b0add;color:${project.color};font-size:8px;letter-spacing:.12em;font-weight:800">LIVE DASHBOARD</span>` : ''}
         </div>
         <div class="p-5"><div class="flex flex-wrap gap-1.5 mb-3"><span class="bg-amber-950/40 text-amber-400 text-[10px] px-2 py-1 rounded border border-amber-900/50 font-bold">${project.tag}</span></div><h3 class="text-lg font-bold text-white">${project.title}</h3><p class="text-sm text-gray-400 mt-2">${project.description}</p></div>
       </div>
-      <div class="p-5 pt-0 project-actions"><a href="${project.dashboard}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-[#e5383b] hover:bg-[#ba181b] text-white transition">Open dashboard ↗</a><a href="${project.repo}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center bg-[#2b1f1d] hover:bg-[#e5383b] hover:text-white text-gray-300 transition">GitHub repository ↗</a></div>`;
+      <div class="p-5 pt-0 project-actions" style="grid-template-columns:${project.dashboard || !project.repoAvailable ? '1fr 1fr' : '1fr'}">${dashboard}${repository}</div>`;
     grid.appendChild(card);
   });
 })();
