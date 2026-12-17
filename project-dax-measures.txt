@@ -1,0 +1,17 @@
+// Statistical GroupBy Processing Tool
+// Import data/observations.csv as Observations.
+Total Observations = COUNTROWS(Observations)
+Total Revenue = SUM(Observations[Revenue])
+Average Row Revenue = AVERAGE(Observations[Revenue])
+Median Row Revenue = MEDIAN(Observations[Revenue])
+Revenue Standard Deviation = STDEV.S(Observations[Revenue])
+
+// E-commerce Customer RFM Segmentation
+// Import data/rfm_customers.csv as Customers.
+Total Customers = DISTINCTCOUNT(Customers[CustomerID])
+Orders = SUM(Customers[Frequency])
+Monetary Value = SUM(Customers[MonetaryValue])
+Average Recency Days = AVERAGE(Customers[RecencyDays])
+Champions = CALCULATE([Total Customers], Customers[Segment] = "Champions")
+
+// NumPy/SQL/desktop apps use Python-calculated measures or SQLite; see each project's docs.

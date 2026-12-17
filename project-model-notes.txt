@@ -1,0 +1,29 @@
+# Dataset Merging & Aggregation
+One order line per OrderID; dimension lookup keys are unique. Relationships: DimProduct[ProductKey] 1→* FactOrders[ProductKey], DimRegion[RegionKey] 1→* FactOrders[RegionKey], DimCustomer[CustomerKey] 1→* FactOrders[CustomerKey], all single-direction dimension-to-fact. The Python loader validates uniqueness and foreign-key coverage before output.
+
+# Statistical GroupBy
+One synthetic observation per ObservationID. Use one-to-many, single-direction dimensions for Month, Region and Category. Report sample size with mean/median/stddev; no inferential or causal claims.
+
+# Customer RFM
+RFM table grain: one pseudonymous CustomerID, derived from transaction facts. If modeling source orders in Power BI, relate DimCustomer 1→* FactOrders and DimDate 1→* FactOrders. Segment rules live in docs/RFM_RULES.md and are heuristic.
+
+# NumPy Metrics
+Fact table grain: Month × ProductLine. Date and ProductLine dimensions relate one-to-many into the fact. Margin is weighted total profit / total revenue; growth is per product line.
+
+# Monte Carlo
+Scenario table grain: Portfolio × simulated path; each record is one path summary, not daily market data. Filter by Portfolio and compare simulated ReturnPct / MaxDrawdownPct. Seeded illustrative scenarios only.
+
+# Database connector
+SQLite orders table grain: one order line per primary key; Region and Product are descriptive labels. SQL schema and bound-parameter query are in sql/ and src/.
+
+# SQL inventory CRUD
+Inventory grain: one record per ProductID; movement grain: one stock delta per movement_id. Link product one-to-many to movement. Updates and movement inserts share one transaction.
+
+# Synthetic transaction review
+One row per fictional transaction. AccountCode is a grouping key; transaction time supports velocity rules. Review flags do not mean confirmed fraud.
+
+# Student apps
+One row per StudentID in SQLite. Primary key ensures uniqueness; Score constrained 0–100; CRUD inputs use bound parameters.
+
+# Retail app
+Products one row per ProductID; sales one row per checkout line. Product one-to-many Sales. Checkout sale insert + stock decrement are atomic; demo taxes and products are fictional.
