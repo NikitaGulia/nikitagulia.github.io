@@ -1,0 +1,19 @@
+Week,Product,Warehouse,OpeningStock,Demand,Receipts,ClosingStock,LeadDays,Stockout
+2025-01-06,Router,Delhi Hub,120,32,0,88,5,No
+2025-01-06,Monitor,Mumbai Hub,72,28,0,44,8,No
+2025-01-06,Keyboard,Chennai Hub,95,24,0,71,4,No
+2025-01-13,Router,Delhi Hub,88,35,0,53,5,No
+2025-01-13,Monitor,Mumbai Hub,44,31,20,33,8,No
+2025-01-13,Keyboard,Chennai Hub,71,27,0,44,4,No
+2025-01-20,Router,Delhi Hub,53,38,30,45,5,No
+2025-01-20,Monitor,Mumbai Hub,33,35,0,0,8,Yes
+2025-01-20,Keyboard,Chennai Hub,44,29,0,15,4,No
+2025-01-27,Router,Delhi Hub,45,34,25,36,5,No
+2025-01-27,Monitor,Mumbai Hub,0,32,45,13,8,No
+2025-01-27,Keyboard,Chennai Hub,15,25,20,10,4,No
+2025-02-03,Router,Delhi Hub,36,31,0,5,5,No
+2025-02-03,Monitor,Mumbai Hub,13,29,0,0,8,Yes
+2025-02-03,Keyboard,Chennai Hub,10,24,30,16,4,No
+2025-02-10,Router,Delhi Hub,5,29,40,16,5,No
+2025-02-10,Monitor,Mumbai Hub,0,34,50,16,8,No
+2025-02-10,Keyboard,Chennai Hub,16,28,0,0,4,Yes

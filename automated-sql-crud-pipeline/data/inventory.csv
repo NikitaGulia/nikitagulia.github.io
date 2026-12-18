@@ -1,0 +1,9 @@
+ProductID,Product,Category,OnHand,ReorderLevel,UnitCost,StockStatus,StockValue
+P100,Keyboard,Electronics,7,12,1950,Reorder,13650
+P101,Monitor,Electronics,22,8,10800,Healthy,237600
+P102,Desk Lamp,Home,38,10,620,Healthy,23560
+P103,Headphones,Electronics,9,9,1450,Reorder,13050
+P104,Notebook Set,Office,80,20,180,Healthy,14400
+P105,Desk Organizer,Office,27,8,410,Healthy,11070
+P106,Office Chair,Home,4,6,5100,Reorder,20400
+P107,USB Hub,Electronics,52,15,350,Healthy,18200

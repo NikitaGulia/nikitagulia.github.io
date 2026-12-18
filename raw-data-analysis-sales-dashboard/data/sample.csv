@@ -1,0 +1,17 @@
+OrderID,OrderDate,Region,Category,Channel,Units,Revenue,DiscountPct
+R3001,2025-01-03,North,Electronics,Online,2,4998,5
+R3002,2025-01-11,West,Home,Store,3,3897,0
+R3003,2025-01-24,South,Office,Online,8,3192,10
+R3004,2025-02-05,East,Electronics,Store,1,14500,0
+R3005,2025-02-14,West,Electronics,Online,3,7497,5
+R3006,2025-02-22,North,Home,Store,1,7499,0
+R3007,2025-03-02,South,Office,Online,6,2394,10
+R3008,2025-03-10,West,Electronics,Store,2,29000,0
+R3009,2025-03-19,East,Home,Online,4,5196,5
+R3010,2025-04-04,North,Electronics,Online,2,6598,0
+R3011,2025-04-13,South,Home,Store,1,7499,0
+R3012,2025-04-26,West,Office,Online,12,4788,10
+R3013,2025-05-06,East,Electronics,Store,1,2499,5
+R3014,2025-05-18,North,Office,Online,5,4495,0
+R3015,2025-05-28,West,Home,Store,2,14998,5
+R3016,2025-06-07,South,Electronics,Online,1,14500,0

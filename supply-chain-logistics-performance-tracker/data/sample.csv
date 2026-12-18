@@ -1,0 +1,19 @@
+OrderID,OrderDate,Region,Warehouse,Supplier,Product,UnitsOrdered,UnitsShipped,LeadDays,OnTime,OrderValue
+SC1001,2025-01-08,North,Delhi Hub,Northstar Components,Router,42,42,4,Yes,126000
+SC1002,2025-01-18,West,Mumbai Hub,Western Supply,Monitor,35,31,9,No,248000
+SC1003,2025-02-04,South,Chennai Hub,Southern Parts,Keyboard,80,80,5,Yes,64000
+SC1004,2025-02-19,East,Kolkata Hub,Eastern Trade,Router,28,25,8,No,84000
+SC1005,2025-03-02,North,Delhi Hub,Northstar Components,Monitor,31,31,4,Yes,217000
+SC1006,2025-03-16,West,Mumbai Hub,Western Supply,Keyboard,66,60,7,No,52800
+SC1007,2025-04-03,South,Chennai Hub,Southern Parts,Router,45,45,5,Yes,135000
+SC1008,2025-04-20,East,Kolkata Hub,Eastern Trade,Monitor,24,24,6,Yes,168000
+SC1009,2025-05-05,North,Delhi Hub,Northstar Components,Keyboard,72,72,3,Yes,57600
+SC1010,2025-05-22,West,Mumbai Hub,Western Supply,Router,38,34,10,No,102000
+SC1011,2025-06-07,South,Chennai Hub,Southern Parts,Monitor,29,29,5,Yes,203000
+SC1012,2025-06-26,East,Kolkata Hub,Eastern Trade,Keyboard,58,58,6,Yes,46400
+SC1013,2025-07-08,North,Delhi Hub,Northstar Components,Router,53,53,4,Yes,159000
+SC1014,2025-07-21,West,Mumbai Hub,Western Supply,Monitor,33,30,8,No,231000
+SC1015,2025-08-03,South,Chennai Hub,Southern Parts,Keyboard,74,74,5,Yes,59200
+SC1016,2025-08-17,East,Kolkata Hub,Eastern Trade,Router,39,35,9,No,117000
+SC1017,2025-09-06,North,Delhi Hub,Northstar Components,Monitor,26,26,4,Yes,182000
+SC1018,2025-09-20,West,Mumbai Hub,Western Supply,Keyboard,61,61,6,Yes,48800

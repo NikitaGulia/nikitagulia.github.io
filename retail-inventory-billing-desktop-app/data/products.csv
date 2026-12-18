@@ -1,0 +1,9 @@
+ProductID,Product,Category,Price,OnHand,ReorderLevel,StockStatus,StockValue
+P201,Notebook,Stationery,80,48,10,Healthy,3840
+P202,Pen Pack,Stationery,120,64,15,Healthy,7680
+P203,Desk Lamp,Home,1299,4,5,Low,5196
+P204,Keyboard,Electronics,3299,12,4,Healthy,39588
+P205,Headphones,Electronics,2499,20,6,Healthy,49980
+P206,Water Bottle,Accessories,399,35,8,Healthy,13965
+P207,Backpack,Accessories,1599,14,5,Healthy,22386
+P208,Mouse,Electronics,899,7,8,Low,6293

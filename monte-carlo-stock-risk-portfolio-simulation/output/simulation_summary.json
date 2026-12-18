@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "paths_per_portfolio": 2000,
+  "trading_days": 252,
+  "synthetic_hypothetical_only": true,
+  "portfolios": {
+    "Balanced": {
+      "mean_return_pct": 6.4,
+      "5th_percentile_return_pct": -16.74
+    },
+    "Growth": {
+      "mean_return_pct": 9.39,
+      "5th_percentile_return_pct": -26.67
+    }
+  }
+}

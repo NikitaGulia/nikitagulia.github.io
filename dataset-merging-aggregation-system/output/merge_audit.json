@@ -1,0 +1,12 @@
+{
+  "synthetic_data": true,
+  "orders": 20,
+  "merged_rows": 20,
+  "unmatched_keys": 0,
+  "revenue_total": 168639,
+  "dimension_counts": {
+    "products": 4,
+    "regions": 4,
+    "customers": 11
+  }
+}

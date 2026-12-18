@@ -1,0 +1,2 @@
+# Local demo uses Python standard library SQLite.
+# Optional live MySQL adapter: mysql-connector-python>=9.0

@@ -1,0 +1,9 @@
+CustomerID,Region,LastOrderDate,RecencyDays,Frequency,MonetaryValue,Segment
+C001,North,2025-06-15,15,4,13695.0,Loyal
+C002,West,2025-06-29,1,4,36498.0,Champions
+C003,South,2025-06-08,22,3,17885.0,Loyal
+C004,East,2025-06-30,0,3,15489.0,Champions
+C005,South,2025-06-30,0,2,3998.0,Potential
+C006,East,2025-06-21,9,2,22999.0,Potential
+C007,North,2025-05-27,34,1,2199.0,At risk
+C008,West,2025-06-27,3,1,3499.0,Potential

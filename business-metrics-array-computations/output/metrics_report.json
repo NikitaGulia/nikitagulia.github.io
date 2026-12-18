@@ -1,0 +1,39 @@
+{
+  "synthetic_data": true,
+  "rows": 12,
+  "revenue_total": 4772000.0,
+  "profit_total": 1637000.0,
+  "weighted_margin_pct": 34.30427493713328,
+  "target_variance": 157000.0,
+  "units_total": 2269,
+  "month_over_month_growth_pct_by_product_line": {
+    "Core": [
+      5.41,
+      3.12,
+      4.11,
+      4.57,
+      3.58
+    ],
+    "Digital": [
+      5.24,
+      5.32,
+      3.79,
+      3.65,
+      4.99
+    ]
+  },
+  "cumulative_revenue": [
+    425000,
+    711000,
+    1159000,
+    1460000,
+    1922000,
+    2239000,
+    2720000,
+    3049000,
+    3552000,
+    3893000,
+    4414000,
+    4772000
+  ]
+}

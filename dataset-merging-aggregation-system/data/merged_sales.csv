@@ -1,0 +1,21 @@
+OrderID,OrderDate,CustomerKey,ProductKey,RegionKey,Units,UnitPrice,UnitCost,Product,Category,Region,Segment,Revenue,GrossProfit
+M6001,2025-01-03,C101,P01,R1,2,2499,1450,Wireless Headphones,Electronics,North,Returning,4998,2098
+M6002,2025-01-09,C102,P02,R2,1,14500,10800,HD Monitor,Electronics,West,Returning,14500,3700
+M6003,2025-01-16,C103,P03,R3,5,899,410,Desk Organizer,Office,South,Returning,4495,2445
+M6004,2025-01-27,C101,P04,R4,3,1299,620,Desk Lamp,Home,East,Returning,3897,2037
+M6005,2025-02-04,C104,P01,R1,1,2499,1450,Wireless Headphones,Electronics,North,New,2499,1049
+M6006,2025-02-12,C105,P02,R2,2,14500,10800,HD Monitor,Electronics,West,New,29000,7400
+M6007,2025-02-20,C106,P03,R3,4,899,410,Desk Organizer,Office,South,Returning,3596,1956
+M6008,2025-02-26,C102,P04,R4,6,1299,620,Desk Lamp,Home,East,Returning,7794,4074
+M6009,2025-03-05,C107,P01,R1,3,2499,1450,Wireless Headphones,Electronics,North,Returning,7497,3147
+M6010,2025-03-13,C108,P02,R2,1,14500,10800,HD Monitor,Electronics,West,Returning,14500,3700
+M6011,2025-03-19,C103,P03,R3,8,899,410,Desk Organizer,Office,South,Returning,7192,3912
+M6012,2025-03-29,C109,P04,R4,2,1299,620,Desk Lamp,Home,East,New,2598,1358
+M6013,2025-04-04,C110,P01,R1,4,2499,1450,Wireless Headphones,Electronics,North,New,9996,4196
+M6014,2025-04-12,C111,P02,R2,1,14500,10800,HD Monitor,Electronics,West,New,14500,3700
+M6015,2025-04-20,C104,P03,R3,7,899,410,Desk Organizer,Office,South,New,6293,3423
+M6016,2025-04-28,C105,P04,R4,5,1299,620,Desk Lamp,Home,East,New,6495,3395
+M6017,2025-05-06,C106,P01,R1,2,2499,1450,Wireless Headphones,Electronics,North,Returning,4998,2098
+M6018,2025-05-15,C107,P02,R2,1,14500,10800,HD Monitor,Electronics,West,Returning,14500,3700
+M6019,2025-05-23,C108,P03,R3,6,899,410,Desk Organizer,Office,South,Returning,5394,2934
+M6020,2025-05-30,C109,P04,R4,3,1299,620,Desk Lamp,Home,East,New,3897,2037

@@ -1,0 +1,11 @@
+{
+  "as_of": "2025-06-30",
+  "synthetic_data": true,
+  "customers": 8,
+  "segments": {
+    "At risk": 1,
+    "Champions": 2,
+    "Loyal": 2,
+    "Potential": 3
+  }
+}

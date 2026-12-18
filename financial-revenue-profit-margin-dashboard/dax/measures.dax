@@ -1,0 +1,23 @@
+Total Revenue =
+SUM ( Finance[Revenue] )
+
+Total Expense =
+SUM ( Finance[Expense] )
+
+Gross Profit =
+SUM ( Finance[Profit] )
+
+Profit Margin % =
+DIVIDE ( [Gross Profit], [Total Revenue], 0 )
+
+Budget =
+SUM ( Finance[Budget] )
+
+Revenue Variance =
+[Total Revenue] - [Budget]
+
+Revenue Variance % =
+DIVIDE ( [Revenue Variance], [Budget], 0 )
+
+Revenue YTD =
+TOTALYTD ( [Total Revenue], DimDate[Date] )

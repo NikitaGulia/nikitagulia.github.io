@@ -1,0 +1,26 @@
+Total Orders =
+DISTINCTCOUNT ( Orders[OrderID] )
+
+Units Ordered =
+SUM ( Orders[UnitsOrdered] )
+
+Units Shipped =
+SUM ( Orders[UnitsShipped] )
+
+Fill Rate % =
+DIVIDE ( [Units Shipped], [Units Ordered], 0 )
+
+On-Time Orders =
+CALCULATE ( [Total Orders], Orders[OnTime] = "Yes" )
+
+On-Time Delivery % =
+DIVIDE ( [On-Time Orders], [Total Orders], 0 )
+
+Average Lead Days =
+AVERAGE ( Orders[LeadDays] )
+
+Order Value =
+SUM ( Orders[OrderValue] )
+
+Backordered Units =
+[Units Ordered] - [Units Shipped]

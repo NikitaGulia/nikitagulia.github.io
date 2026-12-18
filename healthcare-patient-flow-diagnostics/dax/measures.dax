@@ -1,0 +1,22 @@
+Total Visits =
+SUM ( Visits[Visits] )
+
+Average Wait Minutes =
+DIVIDE (
+    SUMX ( Visits, Visits[WaitMinutes] * Visits[Visits] ),
+    [Total Visits],
+    0
+)
+
+Average Length of Stay Hours =
+DIVIDE (
+    SUMX ( Visits, Visits[LengthOfStayHours] * Visits[Visits] ),
+    [Total Visits],
+    0
+)
+
+30-Day Return Visits =
+CALCULATE ( [Total Visits], Visits[Return30d] = "Yes" )
+
+30-Day Return Rate =
+DIVIDE ( [30-Day Return Visits], [Total Visits], 0 )

@@ -1,0 +1,16 @@
+{
+  "source": "messy_sales.csv",
+  "synthetic_data": true,
+  "rows_read": 17,
+  "exact_duplicate_rows_removed": 1,
+  "invalid_required_rows_removed": 0,
+  "missing_regions_labeled_unknown": 1,
+  "rows_written": 16,
+  "revenue_total_inr": 133550.0,
+  "category_counts": {
+    "Electronics": 7,
+    "Home": 5,
+    "Office": 4
+  },
+  "output": "data\\cleaned_sales.csv"
+}

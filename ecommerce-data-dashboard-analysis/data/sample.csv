@@ -1,0 +1,17 @@
+OrderID,OrderDate,Region,Channel,Category,Units,Revenue,NetRevenue,OrderStatus
+E4001,2025-01-03,North,App,Electronics,2,9998,9498,Completed
+E4002,2025-01-07,West,Web,Home,3,3897,3897,Completed
+E4003,2025-01-12,South,App,Fashion,4,4796,4556,Completed
+E4004,2025-01-19,East,Web,Electronics,1,14500,14500,Completed
+E4005,2025-02-02,West,App,Home,2,2598,2468,Completed
+E4006,2025-02-08,North,Web,Electronics,1,2499,0,Cancelled
+E4007,2025-02-14,South,App,Fashion,3,3597,3597,Completed
+E4008,2025-02-21,East,Web,Home,5,6495,6170,Completed
+E4009,2025-03-04,West,App,Electronics,2,6598,6598,Completed
+E4010,2025-03-11,North,Web,Fashion,2,2398,2278,Completed
+E4011,2025-03-18,South,App,Home,1,1299,0,Cancelled
+E4012,2025-03-26,East,Web,Electronics,1,14500,13800,Completed
+E4013,2025-04-04,West,App,Fashion,6,7194,6834,Completed
+E4014,2025-04-09,North,Web,Home,3,3897,3897,Completed
+E4015,2025-04-17,South,App,Electronics,2,4998,4998,Completed
+E4016,2025-04-25,East,Web,Fashion,4,4796,0,Cancelled

@@ -1,0 +1,21 @@
+VisitDate,Department,Diagnosis,Visits,WaitMinutes,LengthOfStayHours,Return30d
+2025-01-03,Emergency,Respiratory,18,42,8.2,No
+2025-01-06,Cardiology,Cardiac care,11,31,24.5,Yes
+2025-01-11,Orthopedics,Injury care,9,27,19.1,No
+2025-01-16,Emergency,Injury care,21,49,10.4,No
+2025-01-22,Cardiology,Cardiac care,13,35,27.2,Yes
+2025-02-02,Emergency,Respiratory,17,39,7.8,No
+2025-02-08,Orthopedics,Injury care,12,29,18.3,No
+2025-02-14,Cardiology,Preventive,15,24,5.1,No
+2025-02-20,Emergency,Respiratory,24,53,11.6,Yes
+2025-02-27,Orthopedics,Follow-up,14,22,3.8,No
+2025-03-04,Emergency,Injury care,20,47,9.5,No
+2025-03-10,Cardiology,Cardiac care,12,33,23.8,Yes
+2025-03-16,Orthopedics,Injury care,10,26,17.4,No
+2025-03-22,Emergency,Respiratory,19,44,8.9,No
+2025-03-28,Cardiology,Preventive,16,21,4.7,No
+2025-04-03,Emergency,Injury care,22,51,10.8,Yes
+2025-04-09,Orthopedics,Follow-up,15,20,3.5,No
+2025-04-15,Cardiology,Cardiac care,14,30,22.1,Yes
+2025-04-21,Emergency,Respiratory,23,48,9.7,No
+2025-04-27,Orthopedics,Injury care,11,28,16.9,No
